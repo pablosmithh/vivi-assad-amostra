@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Vivi Assad · Estética facial avançada em Lisboa</title>
-<meta name="description" content="Clínica Vivi Assad em Lisboa (Arroios/Saldanha): Hollywood Face, Hydra Face, micropigmentação, bioestimuladores e mais, com técnicas minimamente invasivas e foco em resultados naturais.">
+<meta name="description" content="Clínica Vivi Assad em Lisboa e São Paulo: Hollywood Face, Hydra Face, micropigmentação, bioestimuladores e mais, com técnicas minimamente invasivas e foco em resultados naturais.">
 <meta property="og:title" content="Vivi Assad · Onde você quer cuidar?">
-<meta property="og:description" content="Um novo conceito de beleza facial natural em Lisboa. Rua de Dona Estefânia, 25.">
+<meta property="og:description" content="Um novo conceito de beleza facial natural, em Lisboa e em São Paulo. Avaliação gratuita.">
 <meta property="og:image" content="https://pablosmithh.github.io/vivi-assad-amostra/og.jpg">
 <meta name="theme-color" content="#f3ece4">
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="kit/kit.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"Vivi Assad Beauty & Academy","telephone":"+351915882197","address":{"@type":"PostalAddress","streetAddress":"Rua de Dona Estefânia, 25","addressLocality":"Lisboa","addressCountry":"PT"},"sameAs":["https://instagram.com/viviassadpt"],"paymentAccepted":"Dinheiro, Multibanco, cartão de crédito, MB Way, transferência bancária, Klarna"}</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BeautySalon","name":"Vivi Assad Beauty & Academy · Lisboa","telephone":"+351915882197","address":{"@type":"PostalAddress","streetAddress":"Rua de Dona Estefânia, 25","addressLocality":"Lisboa","addressCountry":"PT"},"sameAs":["https://instagram.com/viviassadpt"]},{"@context":"https://schema.org","@type":"BeautySalon","name":"Vivi Assad Clinic & Academy · São Paulo","telephone":"+5511992137081","email":"contato@viviassad.com.br","address":{"@type":"PostalAddress","streetAddress":"Av. Rouxinol, 1041, 3º andar, conj. 304, Moema","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"sameAs":["https://instagram.com/viviassad","https://www.tiktok.com/@viviassad","https://www.youtube.com/channel/UCmz2pubecVQz45ueuWFySBQ","https://www.facebook.com/ViviAssadBeauty"]}]</script>
 <style>
 @font-face{font-family:"Hanken";font-weight:300;src:url(HankenGrotesk-300.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Hanken";font-weight:400;src:url(HankenGrotesk-400.woff2) format("woff2");font-display:swap}
@@ -144,7 +144,7 @@ header .botao{min-height:44px;padding:0 20px;font-size:15px}
 .clinica{position:relative;min-height:110vh;display:flex;align-items:flex-end;color:var(--papel);overflow:hidden;background:#140e0b}
 .clinica>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .clinica::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,14,11,.9),rgba(20,14,11,.1) 55%);z-index:1}
-.clinica .conteudo{position:relative;z-index:2;padding:0 var(--rand) clamp(50px,9vh,100px);display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:end;width:100%}
+.clinica .conteudo{position:relative;z-index:2;padding:0 var(--rand) clamp(50px,9vh,100px);display:grid;grid-template-columns:1.3fr 1fr auto;gap:30px;align-items:end;width:100%}
 .clinica h2{font-size:clamp(54px,8vw,150px)}
 .clinica p{color:#e3d6cb;max-width:40ch;margin:0}
 .clinica .olho{color:var(--nude)}
@@ -186,6 +186,107 @@ header .botao{min-height:44px;padding:0 20px;font-size:15px}
 .assinatura{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden;align-items:center;gap:30px;margin-bottom:30px}
 .va{margin:0;aspect-ratio:1;width:min(100%,520px);justify-self:end}.va img{width:100%;height:100%;object-fit:contain}
 @media (max-width:900px){.assinatura{grid-template-columns:1fr}.va{justify-self:center;width:min(86vw,420px)}}
+
+/* troca de unidade */
+.unidades{display:inline-flex;padding:4px;border-radius:999px;background:rgba(36,27,23,.06);gap:2px}
+.unidades button{font:500 14px "Hanken",sans-serif;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--taupe);cursor:pointer;transition:background 200ms ease,color 200ms ease}
+.unidades button[aria-pressed="true"]{background:var(--tinta);color:var(--papel)}
+header .unidades{margin-left:auto;margin-right:10px}
+@media (max-width:900px){header .unidades button{padding:0 10px;font-size:14px}}
+@media (max-width:420px){header .marca span{display:none}}
+/* duas cidades */
+.cidades{padding:clamp(80px,12vh,130px) var(--rand);background:var(--fundo)}
+.cidades h2{font-size:clamp(44px,6vw,104px);max-width:14ch;margin-bottom:40px}
+.cidades .par{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cidade{position:relative;border-radius:28px;padding:clamp(26px,3vw,44px);background:var(--papel);display:flex;flex-direction:column;gap:14px;min-height:340px;overflow:hidden}
+.cidade .nome{font-weight:300;font-size:clamp(48px,6vw,96px);letter-spacing:-.05em;line-height:.9}
+.cidade .pais{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--rose2)}
+.cidade p{margin:0;color:var(--taupe);max-width:44ch}
+.cidade .acoes{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px;padding-top:16px}
+.cidade.escura{background:var(--tinta);color:var(--papel)}.cidade.escura p{color:#d6c8bd}.cidade.escura .botao{background:var(--rose);color:var(--tinta)}.cidade.escura .botao.claro{background:transparent;color:var(--papel);border-color:rgba(251,248,244,.3)}
+.selo{align-self:flex-start;font-size:14px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--nude);color:var(--tinta)}
+.cidade.escura .selo{background:rgba(201,159,140,.25);color:var(--papel)}
+@media (max-width:900px){.cidades .par{grid-template-columns:1fr}.cidade{min-height:0}}
+/* trajetória */
+.trajeto{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:0}
+.trajeto li{padding:12px 0;border-top:1px solid var(--linha);color:var(--tinta);font-size:16px;line-height:1.45}
+.trajeto li b{font-weight:500}
+/* na mídia */
+.midia{padding:clamp(80px,12vh,130px) var(--rand);background:var(--tinta);color:var(--papel)}
+.midia .olho{color:var(--rose)}
+.midia h2{font-size:clamp(44px,6vw,104px);margin-bottom:40px;max-width:13ch}
+.manchetes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.manchetes li{border-top:1px solid rgba(251,248,244,.14)}
+.manchetes a{display:grid;grid-template-columns:120px 1fr auto;gap:18px;align-items:baseline;padding:22px 0;text-decoration:none;min-height:44px}
+.manchetes small{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose)}
+.manchetes span{font-weight:300;font-size:clamp(19px,1.7vw,25px);letter-spacing:-.02em;line-height:1.2;transition:color 200ms ease}
+.manchetes a:hover span{color:var(--rose)}.manchetes i{font-style:normal;color:#9d8d82}
+@media (max-width:900px){.manchetes{grid-template-columns:1fr}.manchetes a{grid-template-columns:1fr auto}.manchetes small{grid-column:1/-1}}
+/* redes */
+.redes{display:grid;grid-template-columns:1.1fr 1fr 1fr 1fr;gap:14px;margin-top:56px}
+.rede{border-radius:22px;padding:24px;background:rgba(251,248,244,.06);text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-height:200px;transition:background 200ms ease,transform 300ms var(--ease)}
+.rede:hover{background:rgba(251,248,244,.11);transform:translateY(-3px)}
+.rede b{font-weight:300;font-size:clamp(44px,4.4vw,72px);letter-spacing:-.05em;line-height:.9;color:var(--papel)}
+.rede span{font-size:15px;color:#d6c8bd;line-height:1.4}
+.rede.video{position:relative;padding:0;overflow:hidden;min-height:260px}
+.rede.video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rede.video::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(24,17,14,.85),rgba(24,17,14,0) 55%)}
+.rede.video div{position:relative;z-index:1;margin-top:auto;padding:22px}
+.rede.video .play{position:absolute;z-index:1;left:22px;top:22px;width:52px;height:52px;border-radius:50%;background:var(--papel);display:grid;place-items:center;color:var(--tinta);font-size:16px}
+@media (max-width:900px){.redes{grid-template-columns:1fr 1fr}.rede.video{grid-column:1/-1}}
+/* também fazemos */
+.tambem{margin-top:44px;padding-top:30px;border-top:1px solid rgba(251,248,244,.14)}
+.tambem p{margin:0 0 16px;color:#cdbfb4}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{font-size:15px;padding:10px 16px;border-radius:999px;border:1px solid rgba(251,248,244,.2);color:var(--papel)}
+/* academy completa */
+.cursos-grade{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px 0}
+.curso{background:var(--papel);border-radius:20px;padding:22px}
+.curso b{display:block;font-weight:400;font-size:clamp(22px,2vw,28px);letter-spacing:-.03em;line-height:1.1;margin-bottom:8px}
+.curso p{margin:0;color:var(--taupe);font-size:15px;line-height:1.45}
+.curso small{display:inline-block;margin-top:12px;font-size:14px;color:var(--rose2);font-weight:500}
+.academy .extra{display:grid;gap:0;margin-bottom:26px}
+.academy details{border-top:1px solid var(--linha)}
+.academy summary{cursor:pointer;list-style:none;min-height:54px;display:flex;align-items:center;justify-content:space-between;font-weight:500}
+.academy summary::-webkit-details-marker{display:none}.academy summary::after{content:"+";color:var(--rose2);font-size:22px;font-weight:300}
+.academy details p,.academy details ul{color:var(--taupe);margin:0 0 18px;font-size:15px}
+.academy details ul{padding-left:18px}
+@media (max-width:900px){.cursos-grade{grid-template-columns:1fr}}
+.vip{display:inline-flex;margin-top:14px;font-size:15px;font-weight:500;color:var(--rose2);min-height:44px;align-items:center}
+[data-so="br"]{display:none!important}html[data-unidade="br"] [data-so="br"]{display:flex!important}html[data-unidade="br"] a.vip[data-so="br"]{display:inline-flex!important}html[data-unidade="br"] [data-so="pt"]{display:none!important}
+footer .colunas{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;border-top:1px solid #3a2d26;padding-top:24px;margin-bottom:20px}
+footer .colunas b{display:block;color:var(--papel);font-weight:500;margin-bottom:6px}
+footer .colunas p{margin:0 0 4px}
+@media (max-width:900px){footer .colunas{grid-template-columns:1fr}}
+
+
+/* vídeos dos reels */
+.tour{position:relative;justify-self:end;width:min(330px,78vw);aspect-ratio:9/16;border-radius:999px 999px 26px 26px;overflow:hidden;border:1px solid rgba(251,248,244,.28);box-shadow:0 30px 60px -30px rgba(0,0,0,.6);background:#21160f}
+.tour video{width:100%;height:100%;object-fit:cover;display:block}
+.tour span{position:absolute;left:0;right:0;bottom:0;padding:16px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;background:linear-gradient(0deg,rgba(20,14,11,.75),transparent)}
+.vcard{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:9/16;background:#21160f}
+.vcard video{width:100%;height:100%;object-fit:cover;display:block}
+.vcard .tocar{position:absolute;inset:0;border:0;padding:0;background:linear-gradient(0deg,rgba(24,17,14,.7),rgba(24,17,14,0) 50%);cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:6px;padding:18px;color:var(--papel);text-align:left;font:inherit}
+.vcard .tocar i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(251,248,244,.92);color:var(--tinta);display:grid;place-items:center;font-style:normal;font-size:20px;transition:transform 200ms var(--ease)}
+.vcard .tocar:hover i{transform:translate(-50%,-50%) scale(1.06)}
+.vcard .tocar b{font-weight:500;font-size:17px}.vcard .tocar small{font-size:14px;color:#e3d6cb}
+.vcard.tocando .tocar{display:none}
+.revista .vcard{width:min(260px,80%);margin-top:28px}
+.tile.tile-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media (max-width:900px){.tour{justify-self:start}}
+
+
+/* espaço beleza */
+.espaco{padding:clamp(90px,14vh,150px) var(--rand);background:var(--papel);display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,80px);align-items:center}
+.espaco h2{font-size:clamp(48px,6.4vw,112px);margin-bottom:22px}
+.espaco p{color:var(--taupe);max-width:40ch}
+.espaco .novo{display:inline-block;font-size:14px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--tinta);color:var(--papel);margin-bottom:18px}
+.trio{display:grid;gap:14px}
+.trio figure{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:720/424;background:var(--nude)}
+.trio figure:nth-child(2){margin-left:12%}.trio figure:nth-child(3){margin-right:12%}
+.trio video{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:900px){.espaco{grid-template-columns:1fr}.trio figure:nth-child(2){margin-left:8%}.trio figure:nth-child(3){margin-right:8%}}
+
 footer{background:var(--tinta);color:#bfb1a6;padding:50px var(--rand) 34px;font-size:14px}
 footer .gigante{min-width:0;font-weight:300;font-size:clamp(48px,7.4vw,130px);letter-spacing:-.06em;line-height:.85;color:var(--papel);margin:0 0 30px}
 footer .gigante span{color:var(--rose)}
@@ -194,10 +295,11 @@ footer a{color:#e3d6cb;display:inline-block;padding:10px 0}
 </style>
 </head>
 <body>
-<div class="aviso">Amostra não oficial da Kinora<span class="so-pc"> · feita para a Vivi Assad com textos e fotos do site e do Instagram da clínica</span></div>
+<div class="aviso">Amostra não oficial da Kinora<span class="so-pc"> · feita para a Vivi Assad com textos e fotos dos sites e das redes dela</span></div>
 <header class="barra" id="barra">
   <a class="marca" href="#inicio" aria-label="Vivi Assad, início"><img src="img/logo-va.webp" alt="" width="900" height="876"><span>Vivi Assad</span></a>
-  <nav aria-label="Seções"><a href="#protocolos">Protocolos</a><a href="#procedimentos">Procedimentos</a><a href="#clinica">Clínica</a><a href="#academy">Academy</a></nav>
+  <nav aria-label="Seções"><a href="#protocolos">Protocolos</a><a href="#procedimentos">Procedimentos</a><a href="#espaco-beleza">Espaço Beleza</a><a href="#academy">Academy</a><a href="#midia">Na mídia</a></nav>
+  <div class="unidades" role="group" aria-label="Unidade"><button type="button" data-u="pt" aria-pressed="true">Lisboa</button><button type="button" data-u="br" aria-pressed="false">São Paulo</button></div>
   <a class="botao" href="#marcar">Marcar</a>
 </header>
 
@@ -205,10 +307,10 @@ footer a{color:#e3d6cb;display:inline-block;padding:10px 0}
   <section class="mapa-hero" aria-label="Mapa do rosto">
     <p class="fundo-palavra k-gigante" data-ajusta=".98" aria-hidden="true">natural</p>
     <div>
-      <p class="olho">Estética facial avançada · Lisboa</p>
+      <p class="olho">Estética facial avançada · Lisboa · São Paulo</p>
       <h1 data-texto>Onde você quer cuidar?</h1>
       <p class="lead" data-entra>Toque numa área do rosto e veja o que a Vivi Assad faz ali. Técnicas minimamente invasivas, sempre com foco em resultados <span class="it">naturais</span>.</p>
-      <div data-entra style="display:flex;flex-wrap:wrap;gap:12px"><a class="botao" href="#marcar">Marcar avaliação <span class="seta" aria-hidden="true">→</span></a><a class="botao claro" href="#protocolos">Protocolos</a></div>
+      <div data-entra style="display:flex;flex-wrap:wrap;gap:12px"><a class="botao" data-wa data-msg="Olá! Gostaria de marcar uma avaliação gratuita." href="https://wa.me/351915882197" target="_blank" rel="noopener">Avaliação gratuita <span class="seta" aria-hidden="true">→</span></a><a class="botao claro" href="#protocolos">Protocolos</a></div>
       <p class="dica-mapa" aria-hidden="true">7 áreas · toque nos pontos</p>
     </div>
     <figure class="rosto" id="rosto">
@@ -243,6 +345,51 @@ footer a{color:#e3d6cb;display:inline-block;padding:10px 0}
       <h2 data-texto>Além do convencional.</h2>
       <p data-entra>Uma profissional apaixonada pela estética facial. Sólido conhecimento científico e uma sensibilidade estética aguçada, para revelar a beleza única de cada paciente.</p>
       <blockquote data-entra>“Cada tratamento é uma experiência que respeita e realça a história pessoal que cada rosto conta.”</blockquote>
+      <ul class="trajeto" data-entra="filhos">
+        <li><b>Formada em fisioterapia</b>, pós-graduada em dermato funcional, estética avançada e cosmetologia.</li>
+        <li><b>Mais de 10 anos</b> de experiência; coordenou por mais de dois anos um dos maiores spas de Sydney, na Austrália.</li>
+        <li>Foi buscar técnicas na <b>Rússia</b> e em <b>Dubai</b>; atende no Brasil, em Portugal e também nos Estados Unidos.</li>
+        <li>Faz <b>trabalho voluntário</b> com vítimas de queimaduras e pessoas com lábio leporino.</li>
+      </ul>
+      <div class="vcard" data-entra><video src="video/vivi-rejuvenescimento.mp4" poster="img/poster-vivi-rejuvenescimento.webp" playsinline preload="none"></video><button class="tocar" type="button"><i aria-hidden="true">▶</i><b>Rejuvenescimento tem idade?</b><small>A Vivi explica · com som</small></button></div>
+    </div>
+  </section>
+
+  <section class="cidades" id="unidades">
+    <p class="olho">Duas clínicas</p>
+    <h2 data-texto>Lisboa e <span class="it">São Paulo.</span></h2>
+    <div class="par" data-entra="filhos">
+      <article class="cidade">
+        <span class="pais">Portugal</span><span class="nome">Lisboa</span>
+        <span class="selo">Avaliação gratuita</span>
+        <p>Rua de Dona Estefânia, 25 · Arroios/Saldanha. Estética facial avançada, micropigmentação, manicure, pedicure e depilação, e as formações da Academy em Lisboa.</p>
+        <div class="acoes"><a class="botao" href="https://wa.me/351915882197?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20uma%20avalia%C3%A7%C3%A3o%20gratuita%20em%20Lisboa." target="_blank" rel="noopener">WhatsApp Lisboa <span class="seta" aria-hidden="true">→</span></a><a class="botao claro" href="https://instagram.com/viviassadpt" target="_blank" rel="noopener">@viviassadpt</a></div>
+      </article>
+      <article class="cidade escura">
+        <span class="pais">Brasil</span><span class="nome">São Paulo</span>
+        <span class="selo">Avaliação gratuita</span>
+        <p>Av. Rouxinol, 1041, 3º andar, conj. 304 · Moema, a 250 m do Shopping Ibirapuera e da estação Eucaliptos (linha lilás). Clínica e centro de treinamento.</p>
+        <div class="acoes"><a class="botao" href="https://wa.me/5511992137081?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20uma%20avalia%C3%A7%C3%A3o%20gratuita%20em%20S%C3%A3o%20Paulo." target="_blank" rel="noopener">WhatsApp São Paulo <span class="seta" aria-hidden="true">→</span></a><a class="botao claro" href="https://instagram.com/viviassad" target="_blank" rel="noopener">@viviassad</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="midia" id="midia">
+    <p class="olho">Vivi na mídia</p>
+    <h2 data-texto>Quem já contou a história dela.</h2>
+    <ul class="manchetes" data-entra="filhos">
+      <li><a href="https://extra.globo.com/mulher/brasileira-viviane-assad-faz-sucesso-com-micropigmentacao-em-portugal-25224854.html" target="_blank" rel="noopener"><small>Extra · Globo</small><span>Brasileira Viviane Assad faz sucesso com micropigmentação em Portugal</span><i>↗</i></a></li>
+      <li><a href="https://www.redetv.uol.com.br/tvfama/blog/beleza-e-saude/empresaria-vivi-assad-vai-a-dubai-em-busca-de-novas-tecnicas-contra-estrias" target="_blank" rel="noopener"><small>RedeTV · TV Fama</small><span>Empresária Vivi Assad vai a Dubai em busca de novas técnicas contra estrias e cicatrizes</span><i>↗</i></a></li>
+      <li><a href="https://gente.ig.com.br/colunas/marcelo-bandeira/2021-09-23/giu-garcia-e-stefany-vaz-deixam-a-pinca-de-lado-e-aderem-a-sobrancelha-natural.html" target="_blank" rel="noopener"><small>iG Gente</small><span>Giu Garcia e Stefany Vaz deixam a pinça de lado e aderem à sobrancelha natural</span><i>↗</i></a></li>
+      <li><a href="https://www.purepeople.com.br/noticia/micropigmentacao-e-usada-em-tratamentos-para-labio-leporino-e-reconstrucao-da-mama_a334752/1" target="_blank" rel="noopener"><small>Purepeople</small><span>Micropigmentação pode ser aliada no tratamento para lábio leporino e reconstrução de mamas</span><i>↗</i></a></li>
+      <li><a href="https://www.uai.com.br/app/noticia/mf-press/2021/10/18/noticias-mf-press-entretenimento,280014/vivi-assad-explica-como-funciona-o-tratamento-estetico-que-busca-melhorias.shtml" target="_blank" rel="noopener"><small>UAI</small><span>Vivi Assad explica o tratamento estético para rugas labiais e periorais</span><i>↗</i></a></li>
+      <li><a href="https://folhanobre.com.br/2021/10/31/vivi-assad-e-referencia-em-tratamento-estetico-com-mais-de-10-anos-de-experiencia-na-area/328783/" target="_blank" rel="noopener"><small>Folha Nobre</small><span>Vivi Assad é referência em tratamento estético, com mais de 10 anos de experiência</span><i>↗</i></a></li>
+    </ul>
+    <div class="redes" data-entra="filhos">
+      <a class="rede video" href="https://www.youtube.com/watch?v=PQF2lP_LtWo" target="_blank" rel="noopener"><img src="img/video-comecou.webp" alt="Vivi Assad de blazer branco, capa do vídeo Como tudo começou" width="720" height="720" loading="lazy"><span class="play" aria-hidden="true">▶</span><div><b style="font-size:clamp(24px,2.2vw,32px)">Como tudo começou?</b><span>O vídeo da Vivi no YouTube</span></div></a>
+      <a class="rede" href="https://instagram.com/viviassad" target="_blank" rel="noopener"><b>156 mil</b><span>seguidores no Instagram @viviassad (e 11,4 mil no @viviassadpt)</span></a>
+      <a class="rede" href="https://www.tiktok.com/@viviassad" target="_blank" rel="noopener"><b>646 mil</b><span>curtidas no TikTok @viviassad, com um vídeo de 1,3 milhão de visualizações</span></a>
+      <a class="rede" href="https://www.youtube.com/channel/UCmz2pubecVQz45ueuWFySBQ" target="_blank" rel="noopener"><b>Aulas</b><span>de micropigmentação labial no YouTube, como o workshop de colorimetria</span></a>
     </div>
   </section>
 
@@ -284,7 +431,12 @@ footer a{color:#e3d6cb;display:inline-block;padding:10px 0}
           <figure><img src="img/p-fullface.webp" alt="Rosto com mapa de pontos de luz" width="900" height="878" loading="lazy"><span>03 / 03</span></figure>
           <div class="corpo">
             <h3>Full <span class="it">Face</span></h3>
-            <p>O rosto visto como um todo. Depois da análise, a Vivi combina os procedimentos que fazem sentido para você, sempre com foco em resultados naturais.</p>
+            <p>O conjunto de todas as micropigmentações, aplicadas de forma estratégica para uma harmonização facial completa, trabalhadas de forma integrada:</p>
+            <ol class="passos">
+              <li><i>01</i><b>Sobrancelhas</b><span>Fio a fio, com pré-desenho aprovado antes.</span></li>
+              <li><i>02</i><b>Lábios</b><span>Cor e definição com a técnica Baby Lips.</span></li>
+              <li><i>03</i><b>Delineado</b><span>Contorno dos olhos que realça o olhar.</span></li>
+            </ol>
             <a class="botao" href="https://wa.me/351915882197?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20uma%20avalia%C3%A7%C3%A3o%20Full%20Face." target="_blank" rel="noopener">Marcar avaliação <span class="seta" aria-hidden="true">→</span></a>
           </div>
         </article>
@@ -308,6 +460,11 @@ footer a{color:#e3d6cb;display:inline-block;padding:10px 0}
       <article class="tile" tabindex="0"><img src="img/pr-revitalizacao.webp" alt="Marcação para revitalização de aréolas" width="860" height="860" loading="lazy"><div><b>Aréolas</b><p>Revitalização e reconstrução: forma, cor e harmonia.</p></div></article>
       <article class="tile" tabindex="0"><img src="img/pr-laser.webp" alt="Depilação a laser" width="860" height="860" loading="lazy"><div><b>Depilação a laser</b><p>Feita pela equipe da clínica.</p></div></article>
       <article class="tile" tabindex="0"><img src="img/pr-manicure.webp" alt="Manicure" width="860" height="860" loading="lazy"><div><b>Manicure e Pedicure</b><p>Acabamento impecável, com foco em saúde e bem-estar.</p></div></article>
+      <article class="tile tile-video" tabindex="0"><video data-auto src="video/skin-analyzer.mp4" poster="img/poster-skin-analyzer.webp" muted loop playsinline preload="none" aria-label="Skin Analyzer: aparelho que analisa a pele"></video><div><b>Skin Analyzer</b><p>Uma tecnologia de inteligência artificial que revela tudo sobre a sua pele, antes de escolher o tratamento.</p></div></article>
+    </div>
+    <div class="tambem" data-entra>
+      <p>Também fazemos (pergunte o que cada unidade oferece):</p>
+      <ul class="chips"><li>HI-FU</li><li>Morpheus</li><li>Lifting de cílios</li><li>Extensão de cílios</li><li>Delineado · contorno dos olhos</li><li>Baby Face</li><li>Micropigmentação labial</li><li>Fio a fio</li><li>Microagulhamento</li><li>Limpeza de pele</li><li>Enzimas</li><li>CO2 híbrido</li><li>Despigmentação a laser</li><li>Remoção de micropigmentação</li><li>Otomodelação</li><li>Threading · Henna</li></ul>
     </div>
   </section>
 
@@ -318,7 +475,7 @@ footer a{color:#e3d6cb;display:inline-block;padding:10px 0}
       <p data-entra>Micropigmentação e nanoblading feitos na clínica e publicados pela Vivi Assad. O pré-desenho é aprovado por você antes de começar.</p>
     </div>
     <div class="colagem">
-      <figure data-entra><img src="img/r-predesenho.webp" alt="Cliente com o pré-desenho das sobrancelhas" width="900" height="1586" loading="lazy"><figcaption>Pré-desenho aprovado antes</figcaption></figure>
+      <figure data-entra><div class="vcard"><video src="video/predesenho.mp4" poster="img/poster-predesenho.webp" playsinline preload="none"></video><button class="tocar" type="button"><i aria-hidden="true">▶</i><b>Do pré-desenho ao resultado</b><small>Vídeo do Instagram · com som</small></button></div><figcaption>Pré-desenho aprovado antes</figcaption></figure>
       <figure data-entra><img src="img/r-sobrancelha.webp" alt="Sobrancelhas naturais depois da micropigmentação" width="720" height="1280" loading="lazy"><figcaption>Sobrancelhas naturais</figcaption></figure>
       <figure data-entra><img src="img/r-nanoblading.webp" alt="Nanoblading a ser feito com luvas pretas" width="640" height="1136" loading="lazy"><figcaption>Nanoblading, fio a fio</figcaption></figure>
       <figure data-entra><img src="img/r-antes-depois-1.webp" alt="Antes e depois de nanoblading" width="540" height="960" loading="lazy"><figcaption>Antes e depois</figcaption></figure>
@@ -328,8 +485,23 @@ footer a{color:#e3d6cb;display:inline-block;padding:10px 0}
   <section class="clinica" id="clinica">
     <img src="img/clinica-luz.webp" alt="Interior da clínica Vivi Assad com luzes douradas e quadros" width="1217" height="2160" loading="lazy">
     <div class="conteudo">
-      <div><p class="olho">A clínica</p><h2 data-texto>Um refúgio em Arroios.</h2></div>
+      <div><p class="olho">A clínica de Lisboa</p><h2 data-texto>Um refúgio em Arroios.</h2></div>
       <div><p data-entra>Luz quente, materiais naturais e calma: um espaço pensado para que o tempo abrande enquanto cuidamos de você.</p><p class="morada" data-entra>Rua de Dona Estefânia, 25 · Arroios/Saldanha</p></div>
+      <div class="tour" data-entra><video data-auto src="video/clinica-tour.mp4" poster="img/poster-clinica-tour.webp" muted loop playsinline preload="none" aria-label="Tour pela clínica de Lisboa: corredores com arcos de luz e salas de mármore"></video><span>Tour pela clínica</span></div>
+    </div>
+  </section>
+
+  <section class="espaco" id="espaco-beleza">
+    <div>
+      <span class="novo">Novo em Lisboa</span>
+      <h2 data-texto>Espaço <span class="it">Beleza.</span></h2>
+      <p data-entra>“Mais beleza, mais cuidado e novas experiências. Seja bem-vindo ao nosso Espaço Beleza!” Espelhos com luz em arco, cadeiras de cabeleireiro, lavatórios e mesas de manicure, no mesmo endereço da clínica.</p>
+      <a class="botao" data-wa data-msg="Olá! Gostaria de saber mais sobre o Espaço Beleza." href="https://wa.me/351915882197" target="_blank" rel="noopener" data-entra>Conhecer o Espaço Beleza <span class="seta" aria-hidden="true">→</span></a>
+    </div>
+    <div class="trio">
+      <figure data-entra><video data-auto src="video/espaco-beleza-1.mp4" poster="img/poster-espaco-beleza-1.webp" muted loop playsinline preload="none" aria-label="Espelhos ovais com luz e cadeiras de cabeleireiro"></video></figure>
+      <figure data-entra><video data-auto src="video/espaco-beleza-2.mp4" poster="img/poster-espaco-beleza-2.webp" muted loop playsinline preload="none" aria-label="Mesas de manicure e lavatórios junto à montra"></video></figure>
+      <figure data-entra><video data-auto src="video/espaco-beleza-3.mp4" poster="img/poster-espaco-beleza-3.webp" muted loop playsinline preload="none" aria-label="Corredor com arcos e divisória de madeira"></video></figure>
     </div>
   </section>
 
@@ -337,9 +509,19 @@ footer a{color:#e3d6cb;display:inline-block;padding:10px 0}
     <div>
       <p class="olho">Vivi Assad Beauty &amp; Academy</p>
       <h2 data-texto>Ela também <span class="it">ensina.</span></h2>
-      <p data-entra>Masterclasses de micropigmentação em Lisboa, com a técnica da Vivi Assad.</p>
-      <ol class="cursos" data-entra="filhos"><li>Micropigmentação de sobrancelhas</li><li>Micropigmentação labial · Baby Lips</li><li>Camuflagem</li></ol>
-      <a class="botao" href="https://wa.me/351915882197?text=Ol%C3%A1!%20Gostaria%20de%20saber%20as%20pr%C3%B3ximas%20datas%20das%20masterclasses." target="_blank" rel="noopener">Próximas datas <span class="seta" aria-hidden="true">→</span></a>
+      <p data-entra>Cursos de especialização em São Paulo (centro de treinamento em Moema) e em Lisboa. Turmas reduzidas, material didático exclusivo, teoria dinâmica e muita prática, com um módulo de atendimento ao cliente e marketing na área estética.</p>
+      <div class="cursos-grade" data-entra="filhos">
+        <div class="curso"><b>Baby Face</b><p>As técnicas mais avançadas disponíveis no mercado mundial, ao seu alcance.</p></div>
+        <div class="curso"><b>Labial · Baby Lips</b><p>Muita prática e técnicas exclusivas: agulhas, pigmentos, biossegurança, anatomia dos lábios e colorimetria.</p><small>Também online</small></div>
+        <div class="curso"><b>Master Class Fio a Fio</b><p>Para quem busca fios naturais, sem aspecto artificial. Vagas limitadas.</p></div>
+        <div class="curso"><b>Camuflagem</b><p>Estrias e cicatrizes, com o módulo paramédico de reconstrução de aréolas.</p></div>
+      </div>
+      <div class="extra" data-entra>
+        <details><summary>Para quem são os cursos?</summary><p>Profissionais liberais, especialistas em design e donos de clínicas.</p></details>
+        <details><summary>O que vem no curso Fio a Fio?</summary><ul><li>Jaleco exclusivo Vivi Assad e apostila</li><li>Indutor manual (tebori) e 3 agulhas</li><li>Pele sintética, lápis dermatográfico e lápis em gel</li><li>Descartáveis para a prática em modelo</li><li>Certificado</li></ul></details>
+        <details><summary>Política de cancelamento</summary><p>Até 20 dias antes: devolução integral ou remarcação. Entre 19 e 10 dias: devolução de 50% ou remarcação sem custo. A partir de 9 dias: sem devolução, com remarcação sem custo para outra data.</p></details>
+      </div>
+      <a class="botao" data-wa data-msg="Olá! Gostaria de saber as próximas datas dos cursos." href="https://wa.me/351915882197" target="_blank" rel="noopener">Próximas turmas <span class="seta" aria-hidden="true">→</span></a>
     </div>
     <figure data-entra><img src="img/academy.webp" alt="Alunas numa masterclass de micropigmentação de sobrancelhas" width="1080" height="1114" loading="lazy"></figure>
   </section>
@@ -348,31 +530,39 @@ footer a{color:#e3d6cb;display:inline-block;padding:10px 0}
     <div>
       <p class="olho">Marcação</p>
       <h2 data-texto>Vamos falar do seu rosto.</h2>
-      <p class="lead" data-entra>Escolha o que procura e fale direto com a clínica pelo WhatsApp.</p>
+      <p class="lead" data-entra>Escolha a cidade e o que procura. A primeira avaliação é gratuita.</p>
+      <div class="unidades" role="group" aria-label="Unidade" style="margin:0 0 18px"><button type="button" data-u="pt" aria-pressed="true">Lisboa</button><button type="button" data-u="br" aria-pressed="false">São Paulo</button></div>
       <div class="opcoes" data-entra="filhos">
-        <a href="https://wa.me/351915882197?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20um%20procedimento%20est%C3%A9tico." target="_blank" rel="noopener"><b>Quero marcar um procedimento estético</b><span>WhatsApp →</span></a>
-        <a href="https://wa.me/351915882197?text=Ol%C3%A1!%20Gostaria%20de%20marcar%20manicure%2C%20pedicure%20ou%20depila%C3%A7%C3%A3o." target="_blank" rel="noopener"><b>Quero marcar manicure, pedicure ou depilação</b><span>WhatsApp →</span></a>
-        <a href="https://wa.me/351915882197?text=Ol%C3%A1!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener"><b>Quero saber mais informações</b><span>WhatsApp →</span></a>
+        <a data-wa data-msg="Olá! Gostaria de marcar uma avaliação gratuita." href="https://wa.me/351915882197" target="_blank" rel="noopener"><b>Quero a minha avaliação gratuita</b><span>WhatsApp →</span></a>
+        <a data-wa data-msg="Olá! Gostaria de marcar um procedimento estético." href="https://wa.me/351915882197" target="_blank" rel="noopener"><b>Quero marcar um procedimento estético</b><span>WhatsApp →</span></a>
+        <a data-so="pt" data-wa data-msg="Olá! Gostaria de marcar manicure, pedicure ou depilação." href="https://wa.me/351915882197" target="_blank" rel="noopener"><b>Quero marcar manicure, pedicure ou depilação</b><span>WhatsApp →</span></a>
+        <a data-so="br" href="mailto:contato@viviassad.com.br"><b>Prefiro escrever por e-mail</b><span>contato@viviassad.com.br</span></a>
       </div>
+      <a class="vip" data-so="pt" href="https://chat.whatsapp.com/GlIFDVVIBCbDsUqnx4eqrx" target="_blank" rel="noopener">Entrar no grupo VIP do WhatsApp (Lisboa) →</a>
       <div class="mapa" data-entra>
-        <iframe title="Mapa: Rua de Dona Estefânia, 25, Lisboa" src="https://www.google.com/maps?q=Rua%20de%20Dona%20Estef%C3%A2nia%2025%2C%20Lisboa&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        <div><p>Rua de Dona Estefânia, 25 · Lisboa</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20de%20Dona%20Estef%C3%A2nia%2025%20Lisboa" target="_blank" rel="noopener">Abrir no Google Maps →</a></div>
+        <iframe id="mapa-if" title="Mapa da clínica Vivi Assad" src="https://www.google.com/maps?q=Rua%20de%20Dona%20Estef%C3%A2nia%2025%2C%20Lisboa&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div><p id="mapa-morada">Rua de Dona Estefânia, 25 · Lisboa</p><a id="mapa-link" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20de%20Dona%20Estef%C3%A2nia%2025%20Lisboa" target="_blank" rel="noopener">Abrir no Google Maps →</a></div>
       </div>
     </div>
     <div class="duvidas">
       <h3>Antes de marcar</h3>
-      <details open><summary>Quais são as formas de pagamento?</summary><p>Dinheiro, cartão Multibanco, cartão de crédito, MB Way e transferência bancária. Também há pagamento em 3x através da Klarna.</p></details>
-      <details><summary>Onde fica a clínica?</summary><p>Rua de Dona Estefânia, 25, em Lisboa, entre Arroios e Saldanha.</p></details>
-      <details><summary>Como marcar?</summary><p>Pelo WhatsApp (+351 915 882 197) ou por mensagem direta no Instagram @viviassadpt.</p></details>
+      <details open><summary>A avaliação é paga?</summary><p>Não: a primeira avaliação é gratuita, em Lisboa e em São Paulo.</p></details>
+      <details><summary>Quais são as formas de pagamento em Lisboa?</summary><p>Dinheiro, cartão Multibanco, cartão de crédito, MB Way e transferência bancária. Também há pagamento em 3x através da Klarna.</p></details>
+      <details><summary>Onde ficam as clínicas?</summary><p>Em Lisboa, na Rua de Dona Estefânia, 25, entre Arroios e Saldanha. Em São Paulo, na Av. Rouxinol, 1041, 3º andar, conj. 304, em Moema.</p></details>
+      <details><summary>Como marcar?</summary><p>Lisboa: WhatsApp +351 915 882 197 ou Instagram @viviassadpt. São Paulo: WhatsApp (11) 99213-7081, e-mail contato@viviassad.com.br ou Instagram @viviassad.</p></details>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="assinatura"><p class="gigante">Vivi <span>Assad</span></p><figure class="va" data-particulas data-brilho data-acende data-volume=".35" data-passo="2" data-cores="#6b4a3c|#b07f6b|#e8c3ae|#fbf1ea"><img src="img/logo-va.webp" alt="Monograma VA da Vivi Assad" width="900" height="876" loading="lazy"></figure></div>
+  <div class="colunas">
+    <div><b>Lisboa</b><p>Rua de Dona Estefânia, 25 · Arroios/Saldanha</p><p><a href="https://wa.me/351915882197" target="_blank" rel="noopener">+351 915 882 197</a> · <a href="https://instagram.com/viviassadpt" target="_blank" rel="noopener">@viviassadpt</a></p></div>
+    <div><b>São Paulo</b><p>Av. Rouxinol, 1041, 3º andar, conj. 304 · Moema</p><p><a href="https://wa.me/5511992137081" target="_blank" rel="noopener">(11) 99213-7081</a> · <a href="mailto:contato@viviassad.com.br">contato@viviassad.com.br</a></p></div>
+    <div><b>Redes</b><p><a href="https://instagram.com/viviassad" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@viviassad" target="_blank" rel="noopener">TikTok</a> · <a href="https://www.youtube.com/channel/UCmz2pubecVQz45ueuWFySBQ" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.facebook.com/ViviAssadBeauty" target="_blank" rel="noopener">Facebook</a></p></div>
+  </div>
   <div class="linhas">
-    <p>Rua de Dona Estefânia, 25 · Lisboa · <a href="https://wa.me/351915882197" target="_blank" rel="noopener">+351 915 882 197</a> · <a href="https://instagram.com/viviassadpt" target="_blank" rel="noopener">@viviassadpt</a></p>
-    <p>Amostra não oficial feita pela Kinora. Textos e fotos do site e do Instagram da clínica; nada foi inventado. Página fora do Google.</p>
+    <p>Amostra não oficial feita pela Kinora. Textos, números e fotos dos sites viviassad.pt e viviassad.com.br e das redes da Vivi Assad (lidos em novembro de 2026); nada foi inventado. Página fora do Google.</p>
   </div>
 </footer>
 
@@ -386,25 +576,46 @@ KIT.iniciar();
 (function(){const b=document.getElementById("barra");const f=()=>b.classList.toggle("desceu",scrollY>20);addEventListener("scroll",f,{passive:true});f();})();
 /* mapa do rosto: cada ponto mostra o que a clínica faz naquela área (textos do site e do Instagram da Vivi Assad) */
 (function(){
-  const W="https://wa.me/351915882197?text=";
+  const W=()=>"https://wa.me/"+(document.documentElement.dataset.unidade==="br"?"5511992137081":"351915882197")+"?text=";
   const A={
     testa:["Testa","Toxina botulínica","Relaxa os músculos das linhas de expressão dinâmicas e suaviza a testa e a glabela, com efeito natural e elegante.","Toxina botulínica"],
     sobrancelhas:["Sobrancelhas","Nanoblading e micropigmentação","Fios recriados um a um, com pré-desenho aprovado por você antes de começar. Sobrancelhas definidas todos os dias.","nanoblading de sobrancelhas"],
-    olhar:["Olhar","Cílios","Procedimentos que realçam o olhar e valorizam o formato dos olhos com naturalidade, definição e elegância.","cílios"],
+    olhar:["Olhar","Cílios e delineado","Lifting e extensão de cílios e micropigmentação do contorno dos olhos: realçam o olhar com naturalidade e definição.","cílios e delineado"],
     sustentacao:["Maçã do rosto","Ácido hialurónico em pontos de sustentação","Restaura suporte, contorno e equilíbrio facial, sem volumizar em excesso. Um dos pilares do Hollywood Face.","Protocolo Hollywood Face"],
-    pele:["Pele","Hydra Face, Skinbooster e CO2","Limpeza profunda e hidratação, renovação da pele e tratamento de textura, manchas e cicatrizes.","tratamentos de pele"],
-    labios:["Lábios","Micropigmentação labial · Baby Lips","Cor e definição para os lábios, com a técnica de micropigmentação da Vivi Assad.","micropigmentação labial"],
-    contorno:["Contorno","Bioestimuladores de colagénio","Firmeza, elasticidade e melhoria progressiva da textura, para um rejuvenescimento gradual, sem alterar traços.","bioestimuladores"]
+    pele:["Pele","Hydra Face, Skinbooster, microagulhamento e CO2","Limpeza profunda e hidratação, renovação da pele, poros e textura, manchas e cicatrizes.","tratamentos de pele"],
+    labios:["Lábios","Baby Lips e preenchimento","Micropigmentação labial com a técnica da Vivi Assad e preenchimento com ácido hialurónico, com resultado natural.","lábios"],
+    contorno:["Contorno","Bioestimuladores, HI-FU e Morpheus","Firmeza, elasticidade e melhoria progressiva da textura, para um rejuvenescimento gradual, sem alterar traços.","bioestimuladores, HI-FU e Morpheus"]
   };
   const pts=[...document.querySelectorAll(".ponto")],c=document.getElementById("cartao"),r=document.getElementById("rosto");
   const el=(i)=>document.getElementById(i);
   const abre=(p)=>{const a=A[p.dataset.area];pts.forEach(x=>x.setAttribute("aria-pressed",x===p));c.classList.add("mudando");r.classList.add("foco");
-    setTimeout(()=>{el("c-area").textContent=a[0];el("c-titulo").textContent=a[1];el("c-texto").textContent=a[2];el("c-link").href=W+encodeURIComponent("Olá! Gostaria de saber mais sobre "+a[3]+".");c.classList.remove("mudando");},180);};
+    setTimeout(()=>{el("c-area").textContent=a[0];el("c-titulo").textContent=a[1];el("c-texto").textContent=a[2];el("c-link").href=W()+encodeURIComponent("Olá! Gostaria de saber mais sobre "+a[3]+".");c.classList.remove("mudando");},180);};
   pts.forEach(p=>{p.addEventListener("click",()=>abre(p));if(matchMedia("(hover:hover)").matches)p.addEventListener("mouseenter",()=>abre(p));});
-  el("c-link").href=W+encodeURIComponent("Olá! Gostaria de saber mais sobre "+A.testa[3]+".");
+  el("c-link").href=W()+encodeURIComponent("Olá! Gostaria de saber mais sobre "+A.testa[3]+".");
   /* passeio automático pelos pontos até a pessoa tocar */
   let i=0,auto=setInterval(()=>{i=(i+1)%pts.length;abre(pts[i]);},4200);const para=()=>{clearInterval(auto);};r.addEventListener("pointerdown",para,{once:true});r.addEventListener("pointerenter",para,{once:true});
   if(matchMedia("(prefers-reduced-motion: reduce)").matches)para();
+})();
+
+
+/* vídeos: os mudos tocam quando aparecem; os com som tocam ao clicar */
+(function(){const calmo=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const io=new IntersectionObserver((es)=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!calmo){v.preload="auto";v.play().catch(()=>{});}else v.pause();}),{threshold:.25});
+  document.querySelectorAll("video[data-auto]").forEach(v=>io.observe(v));
+  document.querySelectorAll(".vcard").forEach(c=>{const v=c.querySelector("video"),b=c.querySelector(".tocar");b.addEventListener("click",()=>{document.querySelectorAll(".vcard video").forEach(o=>{if(o!==v)o.pause();});v.controls=true;v.muted=false;c.classList.add("tocando");v.play().catch(()=>{});});});
+})();
+/* unidade: Lisboa ou São Paulo (troca WhatsApp, mapa e opções); lembra a escolha neste navegador */
+(function(){
+  const U={pt:{wa:"351915882197",morada:"Rua de Dona Estefânia, 25 · Lisboa",q:"Rua de Dona Estefânia 25, Lisboa"},br:{wa:"5511992137081",morada:"Av. Rouxinol, 1041, 3º andar · Moema, São Paulo",q:"Av. Rouxinol 1041, Moema, São Paulo"}};
+  const aplica=(u,inicio)=>{document.documentElement.dataset.unidade=u;document.querySelectorAll(".unidades button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.u===u));
+    document.querySelectorAll("[data-wa]").forEach(a=>{a.href="https://wa.me/"+U[u].wa+(a.dataset.msg?"?text="+encodeURIComponent(a.dataset.msg):"");});
+    const cl=document.getElementById("c-link");if(cl){const q=cl.href.split("?text=")[1]||"";cl.href="https://wa.me/"+U[u].wa+(q?"?text="+q:"");}
+    document.getElementById("mapa-morada").textContent=U[u].morada;document.getElementById("mapa-link").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(U[u].q);
+    const f=document.getElementById("mapa-if"),src="https://www.google.com/maps?q="+encodeURIComponent(U[u].q)+"&z=16&output=embed";if(!inicio||f.dataset.on)f.src=src;else f.dataset.src=src;
+    try{localStorage.setItem("vivi-unidade",u);}catch(e){} if(window.ScrollTrigger&&!inicio)ScrollTrigger.refresh();};
+  let u="pt";try{u=localStorage.getItem("vivi-unidade")||"pt";}catch(e){} if(!U[u])u="pt";
+  document.querySelectorAll(".unidades button").forEach(b=>b.addEventListener("click",()=>aplica(b.dataset.u)));
+  aplica(u,true);
 })();
 addEventListener("load",function(){setTimeout(function(){document.querySelectorAll("img[loading=lazy]").forEach(function(i){i.loading="eager";});var mp=document.querySelector(".mapa iframe");if(mp)mp.loading="eager";},1200);});
 </script>
